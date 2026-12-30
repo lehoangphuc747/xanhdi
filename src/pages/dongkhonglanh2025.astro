@@ -6,11 +6,11 @@ import Layout from '../layouts/Layout.astro';
   <!-- Snowfall Animation Container -->
   <div class="snowfall-container"></div>
   
-  <div class="winter-scene min-h-screen pt-32 pb-32">
-    <div class="container mx-auto px-4 sm:px-6">
+  <div class="winter-scene min-h-screen pt-24 pb-16 sm:pt-32 sm:pb-32">
+    <div class="container mx-auto px-3 sm:px-6">
       <div class="max-w-2xl mx-auto">
         {/* Header */}
-        <div class="mb-8 text-center winter-header">
+        <div class="mb-6 sm:mb-8 text-center winter-header">
           <h1 class="winter-title">
             ĐÔNG KHÔNG LẠNH 2025
           </h1>
@@ -23,38 +23,146 @@ import Layout from '../layouts/Layout.astro';
         </div>
 
         {/* Event Info Card */}
-        <div class="event-info-card mb-8">
+        <div class="event-info-card mb-6 sm:mb-8">
           <p class="event-intro">
-            Chốc chốc mỗi năm đông về, cái lạnh se sắt len lỏi qua từng gian nhà. Chẳng phải ai cũng có một mái ấm đủ đầy, một bàn tay đủ ấm và một ánh nhìn đủ thương chính là hơi ấm giữa ngày đông giá rét.
+            Chốc chốc mỗi năm đông về, cái lạnh se sắt len lỏi qua từng gian nhà. Chẳng phải ai cũng có một mái ấm đủ đầy, một bàn tay đủ ấm và một ánh nhìn đủ thương chính là hơi ấm giữa ngày đông giá rét. Đây cũng là lúc CLB Xanh Thiện Nguyện khoác lên mình một ngày "Đông Không Lạnh". Trải qua 2 mùa, "Đông Không Lạnh" trở lại với diện mạo mới với chủ đề "Khi tim ta đủ ấm" - không chỉ là lời hứa hẹn, mà là nơi ngọn lửa trong tim gần nhau thêm.
           </p>
           <p class="event-highlight">
-            🎵 Đêm nhạc gây quỹ "Đông Không Lạnh khi ta có nhau"
+            🎵 Đêm nhạc gây quỹ "Đông Không Lạnh - Khi Ta Có Nhau"
           </p>
           <div class="event-details">
             <div class="detail-item">
               <span class="detail-icon">📅</span>
-              <span><strong>Thời gian:</strong> 21/12/2025 (19h00 - 21h30)</span>
+              <span><strong>Thời gian:</strong> 21/12/2025 (18h30 - 21h30)</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">🎟️</span>
+              <span><strong>Check-in vé:</strong> Từ 18h00</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">⏰</span>
+              <span><strong>Hạn đăng ký vé online:</strong> 19/12/2025 (20h00)</span>
             </div>
             <div class="detail-item">
               <span class="detail-icon">📍</span>
               <span><strong>Địa điểm:</strong> Homestay Làng Mắm, Huỳnh Tấn Phát, Hoà Hiệp Trung, Đông Hòa</span>
             </div>
             <div class="detail-item">
-              <span class="detail-icon">⏰</span>
-              <span><strong>Hạn đăng ký:</strong> 13/12/2025 - 20/12/2025 (23h59')</span>
-            </div>
-            <div class="detail-item">
               <span class="detail-icon">🎫</span>
               <span><strong>Quyền lợi:</strong> 1 đồ uống + 1 bánh</span>
             </div>
+            <div class="detail-item">
+              <span class="detail-icon">💳</span>
+              <span><strong>Hình thức bán:</strong> Online và offline (tại địa điểm tổ chức)</span>
+            </div>
+          </div>
+          <p class="event-cta">
+            Hãy nhanh tay đăng ký, bởi lẽ "Đông Không Lạnh khi ta có nhau".
+          </p>
+
+          {/* Price List */}
+          <div class="price-list-card">
+            <h3 class="price-title">💰 BẢNG GIÁ VÉ NIÊM YẾT</h3>
+            <div class="price-items">
+              <div class="price-item">
+                <span class="price-icon">🎫</span>
+                <span class="price-label">Vé Người lớn:</span>
+                <span class="price-value">99.000 VNĐ</span>
+              </div>
+              <div class="price-item">
+                <span class="price-icon">🎓</span>
+                <span class="price-label">Vé Học sinh, Sinh viên (dưới 20 tuổi):</span>
+                <span class="price-value">80.000 VNĐ</span>
+              </div>
+              <div class="price-item">
+                <span class="price-icon">👶</span>
+                <span class="price-label">Vé Trẻ em (≤ 6 tuổi):</span>
+                <span class="price-value">50.000 VNĐ</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Zalo Support Section */}
+          <div class="zalo-support-card">
+            <h3 class="zalo-support-title">📱 Tham gia nhóm hỗ trợ khách mua vé</h3>
+            <div class="zalo-qr-wrapper">
+              <img 
+                src="/images/ZaloSupportKhachMuaVe.jpg" 
+                alt="Zalo QR Code" 
+                class="zalo-qr-image"
+              />
+            </div>
+            <p class="zalo-support-text">Quét mã QR hoặc</p>
+            <a 
+              href="https://zalo.me/g/ukhlhu681" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="zalo-support-link"
+            >
+              👉 Nhấn vào đây để tham gia nhóm Zalo
+            </a>
           </div>
         </div>
 
         {/* Form Container */}
         <div class="winter-card">
           <h2 class="form-title">Đăng Ký Tham Gia</h2>
+          
+          {/* Countdown Timer */}
+          <div class="countdown-container" id="countdown-container">
+            <div class="countdown-title">⏰ Thời gian còn lại để đăng ký online</div>
+            <div class="countdown-timer" id="countdown-timer">
+              <div class="countdown-item">
+                <div class="countdown-value" id="days">00</div>
+                <div class="countdown-label">Ngày</div>
+              </div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-item">
+                <div class="countdown-value" id="hours">00</div>
+                <div class="countdown-label">Giờ</div>
+              </div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-item">
+                <div class="countdown-value" id="minutes">00</div>
+                <div class="countdown-label">Phút</div>
+              </div>
+              <div class="countdown-separator">:</div>
+              <div class="countdown-item">
+                <div class="countdown-value" id="seconds">00</div>
+                <div class="countdown-label">Giây</div>
+              </div>
+            </div>
+            <div class="countdown-deadline">Hạn chót: 19/12/2025 - 20:00</div>
+          </div>
+          
+          <div class="countdown-expired" id="countdown-expired" style="display: none;">
+            <div class="expired-icon">⏰</div>
+            <div class="expired-title">Đã hết hạn đăng ký online</div>
+            <div class="expired-text">Vui lòng mua vé trực tiếp tại địa điểm tổ chức</div>
+          </div>
+          
+          {/* Registration Form Link */}
+          <div class="form-link-container" id="form-link-container">
+            <p class="form-instruction">
+              Để hoàn tất đăng ký, vui lòng điền form qua link bên dưới:
+            </p>
+            <a 
+              href="https://forms.gle/HfMwHLvJo3ZK3meh9" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              class="form-register-button"
+            >
+              <span class="button-icon">📝</span>
+              <span class="button-content">
+                <span class="button-main-text">Mở Form Đăng Ký</span>
+                <span class="button-sub-text">Điền thông tin & upload ảnh xác nhận</span>
+              </span>
+            </a>
+          </div>
+
           <form 
             id="dongkhonglanh-form"
+            style="display: none;"
           >
             
             {/* Field 1: Họ và tên */}
@@ -87,7 +195,11 @@ import Layout from '../layouts/Layout.astro';
                 pattern="[0-9]{10}"
                 inputmode="numeric"
                 maxlength="10"
+                minlength="10"
               />
+              <p class="field-note error-note" id="phone-error" style="display: none;">
+                ⚠️ Số điện thoại phải có đúng 10 chữ số!
+              </p>
             </div>
             
             {/* Field 3: Email */}
@@ -103,6 +215,9 @@ import Layout from '../layouts/Layout.astro';
                 class="text-input"
                 placeholder="example@gmail.com"
               />
+              <p class="field-note">
+                ⚠️ Thông tin vé sẽ được gửi qua Email. Vui lòng nhập chính xác địa chỉ email của bạn.
+              </p>
             </div>
             
             {/* Field 4: Năm sinh */}
@@ -121,6 +236,39 @@ import Layout from '../layouts/Layout.astro';
                 inputmode="numeric"
                 maxlength="4"
               />
+            </div>
+
+            {/* Payment Info Section */}
+            <div class="form-payment-info">
+              <h3 class="payment-section-title">💳 Thông Tin Thanh Toán</h3>
+              <div class="payment-grid">
+                <div class="payment-row">
+                  <span class="payment-field-label">Số tài khoản:</span>
+                  <div class="copy-container">
+                    <span class="payment-field-value" id="account-number">1041221504</span>
+                    <button type="button" class="copy-btn" data-target="account-number">
+                      📋 Copy
+                    </button>
+                  </div>
+                </div>
+                <div class="payment-row">
+                  <span class="payment-field-label">Ngân hàng:</span>
+                  <span class="payment-field-value">VIETCOMBANK</span>
+                </div>
+                <div class="payment-row">
+                  <span class="payment-field-label">Chủ tài khoản:</span>
+                  <span class="payment-field-value">NGUYEN LY NHA KY</span>
+                </div>
+                <div class="payment-row transfer-content">
+                  <span class="payment-field-label">Nội dung chuyển khoản:</span>
+                  <div class="copy-container">
+                    <span class="payment-field-value highlight" id="transfer-content">HO TEN - EMAIL - ĐKL25</span>
+                    <button type="button" class="copy-btn" data-target="transfer-content">
+                      📋 Copy
+                    </button>
+                  </div>
+                </div>
+              </div>
             </div>
             
             {/* Field 5: Checkbox/Hidden */}
@@ -156,6 +304,27 @@ import Layout from '../layouts/Layout.astro';
             <p class="message-subtitle">
               Chúng tôi sẽ liên hệ với bạn sớm nhất.
             </p>
+            
+            {/* Zalo Support Section */}
+            <div class="zalo-support-section">
+              <h3 class="zalo-title">📱 Tham gia nhóm hỗ trợ khách mua vé</h3>
+              <div class="qr-container">
+                <img 
+                  src="/images/ZaloSupportKhachMuaVe.jpg" 
+                  alt="Zalo QR Code" 
+                  class="zalo-qr"
+                />
+              </div>
+              <p class="zalo-text">Quét mã QR hoặc</p>
+              <a 
+                href="https://zalo.me/g/ukhlhu681" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                class="zalo-link"
+              >
+                👉 Nhấn vào đây để tham gia nhóm Zalo
+              </a>
+            </div>
           </div>
 
           {/* Error Message */}
@@ -166,6 +335,26 @@ import Layout from '../layouts/Layout.astro';
             <p class="message-title">
               ✗ Có lỗi xảy ra. Vui lòng thử lại!
             </p>
+          </div>
+        </div>
+
+        {/* Important Notice - After Registration */}
+        <div class="winter-card mt-6 sm:mt-8">
+          <div class="notice-link-container">
+            <div class="notice-warning-badge">⚠️ LƯU Ý QUAN TRỌNG</div>
+            <a 
+              href="https://docs.google.com/document/d/18THh96UlfLTn5_112EYPugcbhII1NCtpVsnU71UN5Xo/edit?usp=sharing"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="notice-link"
+            >
+              <span class="notice-icon">📝</span>
+              <span class="notice-text">
+                <span class="notice-main">Vui lòng đọc kỹ hướng dẫn khi tham gia</span>
+                <span class="notice-sub">Nhấn để xem thông tin chi tiết</span>
+              </span>
+              <span class="notice-arrow">➡️</span>
+            </a>
           </div>
         </div>
       </div>
@@ -290,8 +479,8 @@ import Layout from '../layouts/Layout.astro';
     /* === Event Info Card === */
     .event-info-card {
       background: linear-gradient(135deg, rgba(82, 183, 136, 0.08) 0%, rgba(255, 255, 255, 0.95) 100%);
-      border-radius: 20px;
-      padding: 2rem;
+      border-radius: 16px;
+      padding: 1.25rem;
       border: 2px solid rgba(82, 183, 136, 0.3);
       position: relative;
       z-index: 10;
@@ -353,11 +542,503 @@ import Layout from '../layouts/Layout.astro';
       font-weight: 700;
     }
 
+    .event-cta {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brand-accent);
+      text-align: center;
+      margin-top: 1.5rem;
+      padding: 1rem;
+      background: linear-gradient(135deg, var(--brand-warm), var(--brand-accent));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* === Price List === */
+    .price-list-card {
+      background: linear-gradient(135deg, rgba(212, 137, 91, 0.05) 0%, rgba(255, 255, 255, 0.95) 100%);
+      border-radius: 16px;
+      padding: 1.25rem;
+      border: 1.5px solid rgba(212, 137, 91, 0.3);
+      margin-top: 1.5rem;
+      box-shadow: 0 4px 20px rgba(212, 137, 91, 0.08);
+    }
+
+    .price-title {
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 800;
+      color: var(--brand-primary);
+      text-align: center;
+      margin-bottom: 1rem;
+      text-shadow: 0 2px 4px rgba(45, 106, 79, 0.1);
+    }
+
+    .price-items {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .price-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'Quicksand', sans-serif;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid rgba(212, 137, 91, 0.15);
+      transition: all 0.2s ease;
+      gap: 0.75rem;
+    }
+
+    .price-item:last-child {
+      border-bottom: none;
+    }
+
+    .price-item:hover {
+      padding-left: 0.5rem;
+    }
+
+    .price-icon {
+      font-size: 1.375rem;
+      margin-right: 0.625rem;
+      flex-shrink: 0;
+    }
+
+    .price-label {
+      font-weight: 600;
+      color: var(--text-primary);
+      flex: 1;
+      font-size: 0.9375rem;
+      line-height: 1.5;
+    }
+
+    .price-value {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--brand-accent);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* === Notice Link === */
+    .notice-link-container {
+      margin-top: 1.5rem;
+      text-align: center;
+    }
+
+    .notice-warning-badge {
+      display: inline-block;
+      font-family: 'Nunito', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: #d32f2f;
+      background: linear-gradient(135deg, #fff3e0 0%, #ffebee 100%);
+      padding: 0.375rem 0.875rem;
+      border-radius: 20px;
+      margin-bottom: 0.75rem;
+      border: 2px solid #ff9800;
+      letter-spacing: 0.05em;
+      animation: pulse 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(255, 152, 0, 0.4);
+      }
+      50% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 8px rgba(255, 152, 0, 0);
+      }
+    }
+
+    .notice-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-family: 'Quicksand', sans-serif;
+      color: #d32f2f;
+      background: linear-gradient(135deg, #fff8e1 0%, #ffe0b2 100%);
+      padding: 1rem 1.5rem;
+      border-radius: 12px;
+      text-decoration: none;
+      border: 2px solid #ff9800;
+      transition: all 0.3s ease;
+      min-height: 60px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      box-shadow: 0 4px 15px rgba(255, 152, 0, 0.2);
+      width: 100%;
+      max-width: 100%;
+    }
+
+    .notice-icon {
+      font-size: 1.75rem;
+      flex-shrink: 0;
+    }
+
+    .notice-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      flex: 1;
+      text-align: left;
+    }
+
+    .notice-main {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: #d32f2f;
+    }
+
+    .notice-sub {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: #e65100;
+      margin-top: 0.25rem;
+    }
+
+    .notice-arrow {
+      font-size: 1.25rem;
+      flex-shrink: 0;
+      animation: bounce 1s ease-in-out infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateX(0);
+      }
+      50% {
+        transform: translateX(5px);
+      }
+    }
+
+    .notice-link:hover {
+      background: linear-gradient(135deg, #fff3e0 0%, #ffcc80 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 152, 0, 0.3);
+      border-color: #f57c00;
+    }
+
+    .notice-link:active {
+      transform: translateY(0);
+    }
+
+    /* === Countdown Timer === */
+    .countdown-container {
+      margin: 1.5rem 0;
+      padding: 1.25rem;
+      background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(147, 51, 234, 0.1));
+      border-radius: 16px;
+      border: 2px solid rgba(59, 130, 246, 0.3);
+      text-align: center;
+    }
+
+    .countdown-title {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #1e40af;
+      margin-bottom: 1rem;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .countdown-timer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.5rem;
+      margin: 1rem 0;
+      flex-wrap: wrap;
+    }
+
+    .countdown-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 60px;
+    }
+
+    .countdown-value {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #1e40af;
+      font-family: 'Nunito', sans-serif;
+      background: white;
+      border-radius: 8px;
+      padding: 0.5rem 0.75rem;
+      min-width: 60px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      animation: pulse-subtle 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-subtle {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.02);
+      }
+    }
+
+    .countdown-label {
+      font-size: 0.75rem;
+      color: #64748b;
+      margin-top: 0.25rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .countdown-separator {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #3b82f6;
+      margin: 0 0.25rem;
+      align-self: flex-start;
+      padding-top: 0.5rem;
+    }
+
+    .countdown-deadline {
+      font-size: 0.875rem;
+      color: #64748b;
+      margin-top: 0.75rem;
+      font-style: italic;
+    }
+
+    .countdown-expired {
+      margin: 1.5rem 0;
+      padding: 2rem 1.5rem;
+      background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(220, 38, 38, 0.1));
+      border-radius: 16px;
+      border: 2px solid rgba(239, 68, 68, 0.3);
+      text-align: center;
+    }
+
+    .expired-icon {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    .expired-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #dc2626;
+      margin-bottom: 0.5rem;
+      font-family: 'Nunito', sans-serif;
+    }
+
+    .expired-text {
+      font-size: 1rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    @media (max-width: 640px) {
+      .countdown-title {
+        font-size: 0.875rem;
+      }
+
+      .countdown-value {
+        font-size: 1.5rem;
+        min-width: 50px;
+        padding: 0.375rem 0.5rem;
+      }
+
+      .countdown-item {
+        min-width: 50px;
+      }
+
+      .countdown-separator {
+        font-size: 1.25rem;
+        margin: 0 0.125rem;
+      }
+
+      .countdown-label {
+        font-size: 0.625rem;
+      }
+
+      .countdown-deadline {
+        font-size: 0.75rem;
+      }
+
+      .expired-icon {
+        font-size: 2.5rem;
+      }
+
+      .expired-title {
+        font-size: 1.125rem;
+      }
+
+      .expired-text {
+        font-size: 0.875rem;
+      }
+    }
+
+    /* === Zalo Support Card === */
+    .zalo-support-card {
+      background: linear-gradient(135deg, rgba(0, 104, 255, 0.05), rgba(0, 132, 255, 0.08));
+      border-radius: 16px;
+      padding: 1.5rem 1.25rem;
+      border: 1.5px solid rgba(0, 104, 255, 0.3);
+      margin-top: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 104, 255, 0.1);
+    }
+
+    .zalo-support-title {
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 1.25rem;
+    }
+
+    .zalo-qr-wrapper {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .zalo-qr-image {
+      max-width: 240px;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .zalo-support-text {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      margin: 1rem 0 0.75rem 0;
+    }
+
+    .zalo-support-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--white);
+      background: linear-gradient(135deg, #0068FF 0%, #0084FF 100%);
+      padding: 0.75rem 1.25rem;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0, 104, 255, 0.3);
+      min-height: 44px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .zalo-support-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 104, 255, 0.4);
+    }
+
+    .zalo-support-link:active {
+      transform: translateY(0);
+    }
+
+    /* === Form Link Container === */
+    .form-link-container {
+      text-align: center;
+      padding: 2rem 0;
+    }
+
+    .form-instruction {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 1rem;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .form-register-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
+      color: var(--white);
+      padding: 1.25rem 2rem;
+      border-radius: 16px;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(45, 106, 79, 0.3);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      min-height: 80px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .form-register-button::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(135deg, var(--brand-secondary) 0%, var(--brand-accent) 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      z-index: 0;
+    }
+
+    .form-register-button:hover::before {
+      opacity: 1;
+    }
+
+    .form-register-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 35px rgba(45, 106, 79, 0.4);
+    }
+
+    .form-register-button:active {
+      transform: translateY(-1px);
+    }
+
+    .button-icon {
+      font-size: 2rem;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .button-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+
+    .button-main-text {
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+    }
+
+    .button-sub-text {
+      font-size: 0.875rem;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
     /* === Form Card === */
     .winter-card {
       background: rgba(255, 255, 255, 0.95);
-      border-radius: 24px;
-      padding: 3rem 2.5rem;
+      border-radius: 20px;
+      padding: 2rem 1.25rem;
       box-shadow: 0 15px 50px rgba(45, 106, 79, 0.15);
       border: 2px solid var(--brand-secondary);
       position: relative;
@@ -394,16 +1075,16 @@ import Layout from '../layouts/Layout.astro';
 
     /* === Form Groups === */
     .form-group {
-      margin-bottom: 2rem;
+      margin-bottom: 1.5rem;
     }
 
     .form-label {
       font-family: 'Quicksand', sans-serif;
-      font-size: 1rem;
+      font-size: 0.9375rem;
       font-weight: 600;
       color: var(--brand-primary);
       display: block;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.5rem;
       letter-spacing: 0.01em;
     }
 
@@ -416,14 +1097,16 @@ import Layout from '../layouts/Layout.astro';
     .text-input {
       font-family: 'Quicksand', sans-serif;
       width: 100%;
-      padding: 1rem 1.25rem;
+      padding: 0.875rem 1rem;
       background: var(--white);
       border: 2px solid var(--brand-light);
-      border-radius: 14px;
-      font-size: 1rem;
+      border-radius: 12px;
+      font-size: 16px;
       color: var(--text-primary);
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-      line-height: 1.6;
+      line-height: 1.5;
+      -webkit-appearance: none;
+      appearance: none;
     }
 
     .text-input::placeholder {
@@ -437,6 +1120,132 @@ import Layout from '../layouts/Layout.astro';
       background: var(--white);
       box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.15);
       transform: translateY(-2px);
+    }
+
+    /* === Payment Info in Form === */
+    .form-payment-info {
+      margin: 1.5rem 0;
+      padding: 1.25rem 1rem;
+      background: linear-gradient(135deg, rgba(82, 183, 136, 0.08), rgba(45, 106, 79, 0.05));
+      border: 2px solid var(--brand-secondary);
+      border-radius: 12px;
+    }
+
+    .payment-section-title {
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .payment-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .payment-row {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 0.875rem 1rem;
+      background: var(--white);
+      border-radius: 10px;
+      font-family: 'Quicksand', sans-serif;
+      gap: 0.625rem;
+    }
+
+    .payment-row.transfer-content {
+      background: linear-gradient(135deg, rgba(244, 162, 97, 0.12), rgba(212, 137, 91, 0.08));
+      border: 1px solid var(--brand-accent);
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .payment-field-label {
+      font-weight: 600;
+      color: var(--text-secondary);
+      font-size: 0.8125rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .payment-field-value {
+      font-weight: 700;
+      color: var(--brand-primary);
+      font-size: 0.9375rem;
+      user-select: all;
+      word-break: break-all;
+      width: 100%;
+    }
+
+    .payment-field-value.highlight {
+      color: var(--brand-accent);
+      font-style: italic;
+    }
+
+    .copy-container {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0.625rem;
+      width: 100%;
+    }
+
+    .transfer-content .copy-container {
+      width: 100%;
+    }
+
+    .copy-btn {
+      font-family: 'Quicksand', sans-serif;
+      padding: 0.625rem 1rem;
+      background: var(--brand-secondary);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      white-space: nowrap;
+      width: 100%;
+      min-height: 44px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+      text-align: center;
+    }
+
+    .copy-btn:hover {
+      background: var(--brand-primary);
+      transform: scale(1.05);
+    }
+
+    .copy-btn:active {
+      transform: scale(0.95);
+    }
+
+    .copy-btn.copied {
+      background: var(--brand-accent);
+    }
+
+    /* === Field Note === */
+    .field-note {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 0.85rem;
+      color: var(--brand-accent);
+      margin-top: 0.5rem;
+      padding: 0.5rem 0.75rem;
+      background: linear-gradient(135deg, rgba(244, 162, 97, 0.08), rgba(212, 137, 91, 0.05));
+      border-left: 3px solid var(--brand-accent);
+      border-radius: 6px;
+      line-height: 1.5;
+    }
+
+    .field-note.error-note {
+      color: #d32f2f;
+      background: linear-gradient(135deg, rgba(211, 47, 47, 0.08), rgba(211, 47, 47, 0.05));
+      border-left-color: #d32f2f;
     }
 
     /* === Radio & Checkbox Groups === */
@@ -526,12 +1335,12 @@ import Layout from '../layouts/Layout.astro';
     /* === Submit Button === */
     .winter-button {
       width: 100%;
-      padding: 1.125rem 2rem;
+      padding: 1rem 2rem;
       background: linear-gradient(135deg, var(--brand-primary) 0%, var(--brand-secondary) 100%);
       border: none;
-      border-radius: 14px;
+      border-radius: 12px;
       font-family: 'Nunito', sans-serif;
-      font-size: 1.125rem;
+      font-size: 1.0625rem;
       font-weight: 700;
       color: white;
       cursor: pointer;
@@ -540,6 +1349,9 @@ import Layout from '../layouts/Layout.astro';
       transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       box-shadow: 0 8px 25px rgba(45, 106, 79, 0.3);
       margin-top: 1.5rem;
+      min-height: 48px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
     }
 
     .button-text {
@@ -625,18 +1437,230 @@ import Layout from '../layouts/Layout.astro';
       margin: 0;
     }
 
-    /* === Responsive === */
-    @media (max-width: 640px) {
+    /* === Zalo Support Section === */
+    .zalo-support-section {
+      margin-top: 2rem;
+      padding: 1.5rem;
+      background: var(--white);
+      border-radius: 12px;
+      border: 2px solid var(--brand-secondary);
+      text-align: center;
+    }
+
+    .zalo-title {
+      font-family: 'Nunito', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--brand-primary);
+      margin-bottom: 1.5rem;
+    }
+
+    .qr-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .zalo-qr {
+      max-width: 280px;
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .zalo-text {
+      font-family: 'Quicksand', sans-serif;
+      font-size: 1rem;
+      color: var(--text-secondary);
+      margin: 1rem 0 0.75rem 0;
+    }
+
+    .zalo-link {
+      display: inline-block;
+      font-family: 'Quicksand', sans-serif;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--white);
+      background: linear-gradient(135deg, #0068FF 0%, #0084FF 100%);
+      padding: 0.75rem 1.25rem;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 12px rgba(0, 104, 255, 0.3);
+      min-height: 44px;
+      touch-action: manipulation;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .zalo-link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 104, 255, 0.4);
+    }
+
+    /* === Responsive - Desktop Adjustments === */
+    @media (min-width: 641px) {
       .winter-card {
-        padding: 2rem 1.5rem;
+        padding: 2.5rem 2rem;
+        border-radius: 24px;
       }
 
+      .form-register-button {
+        padding: 1.5rem 2.5rem;
+      }
+
+      .button-main-text {
+        font-size: 1.25rem;
+      }
+
+      .button-sub-text {
+        font-size: 0.9375rem;
+      }
+
+      .event-info-card {
+        padding: 2rem;
+        border-radius: 20px;
+      }
+
+      .form-group {
+        margin-bottom: 2rem;
+      }
+
+      .form-label {
+        font-size: 1rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .text-input {
+        padding: 1rem 1.25rem;
+        border-radius: 14px;
+      }
+
+      .winter-button {
+        border-radius: 14px;
+        padding: 1.125rem 2rem;
+        font-size: 1.125rem;
+      }
+
+      .price-list-card {
+        padding: 2rem 1.5rem;
+        border-radius: 20px;
+      }
+
+      .price-title {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .price-items {
+        gap: 0;
+      }
+
+      .price-item {
+        padding: 1rem 0;
+      }
+
+      .price-icon {
+        font-size: 1.5rem;
+      }
+
+      .price-label {
+        font-size: 1rem;
+      }
+
+      .price-value {
+        font-size: 1.125rem;
+      }
+
+      .detail-item {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 1rem;
+      }
+
+      .payment-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+      }
+
+      .payment-row.transfer-content {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .copy-container {
+        flex-direction: row;
+        width: auto;
+        align-items: center;
+        gap: 0.75rem;
+      }
+
+      .copy-btn {
+        width: auto;
+        padding: 0.5rem 1rem;
+        min-height: 36px;
+      }
+
+      .payment-field-value {
+        font-size: 1rem;
+        width: auto;
+      }
+
+      .payment-field-label {
+        font-size: 0.9rem;
+        margin-bottom: 0;
+      }
+
+      .form-payment-info {
+        padding: 1.5rem;
+        border-radius: 16px;
+        margin: 2rem 0;
+      }
+
+      .payment-section-title {
+        font-size: 1.15rem;
+        margin-bottom: 1.25rem;
+      }
+    }
+
+    @media (max-width: 640px) {
       .winter-title {
-        font-size: 2rem;
+        font-size: 1.75rem;
+        margin-bottom: 0.75rem;
       }
 
       .winter-subtitle {
-        font-size: 1.75rem;
+        font-size: 1.125rem;
+      }
+
+      .winter-tagline {
+        font-size: 0.875rem;
+      }
+
+      .event-intro {
+        font-size: 0.9375rem;
+        text-align: left;
+      }
+
+      .form-title {
+        font-size: 1.375rem;
+      }
+    }
+
+    @media (max-width: 374px) {
+      .winter-title {
+        font-size: 1.5rem;
+      }
+
+      .winter-subtitle {
+        font-size: 1rem;
+      }
+
+      .price-value {
+        font-size: 0.9375rem;
       }
     }
   </style>
@@ -648,6 +1672,22 @@ import Layout from '../layouts/Layout.astro';
       const form = document.getElementById('dongkhonglanh-form') as HTMLFormElement | null;
       const successMessage = document.getElementById('success-message');
       const errorMessage = document.getElementById('error-message');
+      const phoneInput = document.getElementById('field-phone') as HTMLInputElement | null;
+      const phoneError = document.getElementById('phone-error');
+      
+      // Real-time phone validation
+      phoneInput?.addEventListener('input', function() {
+        const value = this.value;
+        const isValid = /^[0-9]{10}$/.test(value);
+        
+        if (value.length > 0 && !isValid) {
+          phoneError?.style.setProperty('display', 'block');
+          this.style.borderColor = '#d32f2f';
+        } else {
+          phoneError?.style.setProperty('display', 'none');
+          this.style.borderColor = '';
+        }
+      });
       
       form?.addEventListener('submit', async function(e) {
         e.preventDefault();
@@ -675,6 +1715,7 @@ import Layout from '../layouts/Layout.astro';
         // Validate phone is 10 digits
         if (!/^[0-9]{10}$/.test(phoneField.value)) {
           alert('Số điện thoại phải có đúng 10 chữ số!');
+          phoneError?.style.setProperty('display', 'block');
           phoneField?.focus();
           return;
         }
@@ -741,6 +1782,170 @@ import Layout from '../layouts/Layout.astro';
           errorMessage?.classList.add('show');
           errorMessage?.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
+      });
+    });
+  </script>
+
+  <script>
+    // Normalize Vietnamese text to uppercase without diacritics
+    function normalizeVietnamese(str) {
+      return str
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .toUpperCase()
+        .replace(/Đ/g, 'D');
+    }
+
+    // Update transfer content dynamically
+    function updateTransferContent() {
+      const nameInput = document.querySelector('input[name="entry.1010974714"]');
+      const emailInput = document.querySelector('input[name="entry.698410166"]');
+      const transferContentElement = document.getElementById('transfer-content');
+      
+      if (!transferContentElement) return;
+
+      const name = nameInput?.value.trim() || 'HO TEN';
+      const email = emailInput?.value.trim() || 'EMAIL';
+      
+      const normalizedName = normalizeVietnamese(name);
+      const transferContent = `${normalizedName} - ${email} - ĐKL25`;
+      
+      transferContentElement.textContent = transferContent;
+    }
+
+    // Copy to clipboard function with fallback
+    function copyText(text, button) {
+      // Try modern clipboard API first
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+          const originalText = button.textContent;
+          button.textContent = '✓ Copied!';
+          button.classList.add('copied');
+          
+          setTimeout(() => {
+            button.textContent = originalText;
+            button.classList.remove('copied');
+          }, 2000);
+        }).catch(err => {
+          console.error('Clipboard API failed:', err);
+          fallbackCopy(text, button);
+        });
+      } else {
+        // Fallback for non-HTTPS or older browsers
+        fallbackCopy(text, button);
+      }
+    }
+
+    // Fallback copy method using textarea
+    function fallbackCopy(text, button) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.top = '-9999px';
+      textarea.style.left = '-9999px';
+      document.body.appendChild(textarea);
+      
+      try {
+        textarea.select();
+        textarea.setSelectionRange(0, 99999);
+        const successful = document.execCommand('copy');
+        
+        if (successful) {
+          const originalText = button.textContent;
+          button.textContent = '✓ Copied!';
+          button.classList.add('copied');
+          
+          setTimeout(() => {
+            button.textContent = originalText;
+            button.classList.remove('copied');
+          }, 2000);
+        } else {
+          button.textContent = '❌ Failed';
+          setTimeout(() => {
+            button.textContent = '📋 Copy';
+          }, 2000);
+        }
+      } catch (err) {
+        console.error('Fallback copy failed:', err);
+        button.textContent = '❌ Failed';
+        setTimeout(() => {
+          button.textContent = '📋 Copy';
+        }, 2000);
+      } finally {
+        document.body.removeChild(textarea);
+      }
+    }
+
+    // Countdown Timer
+    function initCountdown() {
+      // Deadline: 19/12/2025 20:00 (Vietnam timezone)
+      const deadline = new Date('2025-12-19T20:00:00+07:00').getTime();
+      
+      const countdownContainer = document.getElementById('countdown-container');
+      const countdownExpired = document.getElementById('countdown-expired');
+      const formLinkContainer = document.getElementById('form-link-container');
+      
+      function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = deadline - now;
+        
+        if (distance < 0) {
+          // Countdown expired
+          if (countdownContainer) countdownContainer.style.display = 'none';
+          if (countdownExpired) countdownExpired.style.display = 'block';
+          if (formLinkContainer) formLinkContainer.style.display = 'none';
+          return;
+        }
+        
+        // Calculate time units
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+        
+        // Update DOM
+        const daysEl = document.getElementById('days');
+        const hoursEl = document.getElementById('hours');
+        const minutesEl = document.getElementById('minutes');
+        const secondsEl = document.getElementById('seconds');
+        
+        if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+        if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+        if (minutesEl) minutesEl.textContent = String(minutes).padStart(2, '0');
+        if (secondsEl) secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+      
+      // Update immediately
+      updateCountdown();
+      
+      // Update every second
+      setInterval(updateCountdown, 1000);
+    }
+
+    // Initialize on page load
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize countdown timer
+      initCountdown();
+      
+      // Add event listeners for auto-update transfer content
+      const nameInput = document.querySelector('input[name="entry.1010974714"]');
+      const emailInput = document.querySelector('input[name="entry.698410166"]');
+      
+      nameInput?.addEventListener('input', updateTransferContent);
+      emailInput?.addEventListener('input', updateTransferContent);
+
+      // Copy button handlers
+      const copyButtons = document.querySelectorAll('.copy-btn');
+      copyButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          const targetId = this.getAttribute('data-target');
+          const targetElement = document.getElementById(targetId);
+          
+          if (!targetElement) return;
+
+          const text = targetElement.textContent.trim();
+          copyText(text, this);
+        });
       });
     });
   </script>

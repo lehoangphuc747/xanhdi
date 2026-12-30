@@ -1,0 +1,119 @@
+---
+// Hero Section for Homepage - Xanh Thiện Nguyện
+// Phase 1: Modern Visual Foundation - Optimized height, typography, and volunteer CTAs
+---
+
+<section
+  class="relative min-h-[85vh] md:min-h-[80vh] flex flex-col items-center justify-center py-24 px-4 bg-gradient-to-br from-emerald-800 via-green-700 to-teal-600 text-white overflow-hidden"
+>
+  {/* Background overlay - lighter for better contrast */}
+  <div class="absolute inset-0 bg-black/20 z-0"></div>
+
+  {/* Decorative elements */}
+  <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+    <div
+      class="absolute -top-24 -right-24 w-96 h-96 bg-emerald-500/20 rounded-full blur-3xl"
+    >
+    </div>
+    <div
+      class="absolute -bottom-24 -left-24 w-96 h-96 bg-teal-500/20 rounded-full blur-3xl"
+    >
+    </div>
+  </div>
+
+  {/* Content */}
+  <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+    {/* Main Heading */}
+    <h1
+      class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white leading-tight"
+    >
+      Xanh Thiện Nguyện
+    </h1>
+
+    {/* Tagline */}
+    <p
+      class="text-xl md:text-2xl text-white font-medium max-w-2xl mx-auto mb-4"
+    >
+      Lan tỏa yêu thương - Kết nối cộng đồng
+    </p>
+
+    {/* Description */}
+    <p class="text-lg text-white/95 max-w-xl mx-auto mb-10 leading-relaxed">
+      Cùng nhau xây dựng một xã hội tốt đẹp hơn thông qua những hoạt động thiện
+      nguyện ý nghĩa
+    </p>
+
+    {/* CTAs - Volunteer focused */}
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+      {/* Primary CTA: Tham gia sự kiện */}
+      <a
+        href="/TinTuc"
+        class="group relative inline-flex items-center gap-3 px-8 py-4 bg-white text-emerald-800 font-bold text-lg rounded-full shadow-lg hover:shadow-2xl transition-all duration-300 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white min-h-[56px]"
+      >
+        <svg
+          class="w-5 h-5 transition-transform group-hover:scale-110"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"
+          ></path>
+        </svg>
+        <span>Tham gia sự kiện</span>
+        <svg
+          class="w-5 h-5 transition-transform group-hover:translate-x-1"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+        </svg>
+      </a>
+
+      {/* Secondary CTA: Hành trình */}
+      <a
+        href="/HanhTrinh"
+        class="group inline-flex items-center gap-3 px-8 py-4 bg-transparent text-white font-semibold text-lg rounded-full border-2 border-white/80 hover:bg-white hover:text-emerald-800 transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white min-h-[56px]"
+      >
+        <svg
+          class="w-5 h-5"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+          ></path>
+        </svg>
+        <span>Hành trình thiện nguyện</span>
+      </a>
+    </div>
+  </div>
+
+  {/* Scroll indicator */}
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+    <svg
+      class="w-6 h-6 text-white/70"
+      fill="none"
+      viewBox="0 0 24 24"
+      stroke="currentColor"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>
